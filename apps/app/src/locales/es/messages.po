@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-05 19:25-0600\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: es\n"
+
+#. placeholder {0}: item.altitude_m.min
+#. placeholder {1}: item.altitude_m.max
+#. placeholder {2}: item.varieties.join(', ')
+#: src/app/index.tsx
+msgid "{0}–{1} m · {2}"
+msgstr "{0}–{1} m · {2}"
+
+#: src/app/index.tsx
+msgid "Coffee origins"
+msgstr "Orígenes de café"
+
+#: src/app/index.tsx
+msgid "Couldn't load origins. Is the API running?"
+msgstr "No se pudieron cargar los orígenes. ¿Está corriendo la API?"

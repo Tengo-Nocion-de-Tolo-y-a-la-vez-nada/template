@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-05 19:21-0600\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: es\n"
+
+#. placeholder {0}: origin.altitude_m.min
+#. placeholder {1}: origin.altitude_m.max
+#. placeholder {2}: origin.varieties.join(', ')
+#: app/routes/home.tsx
+msgid "{0}–{1} m · {2}"
+msgstr "{0}–{1} m · {2}"
+
+#: app/routes/home.tsx
+msgid "Coffee origins"
+msgstr "Orígenes de café"
+
+#: app/routes/home.tsx
+msgid "Origins"
+msgstr "Orígenes"
+
+#: app/root.tsx
+msgid "Page not found"
+msgstr "Página no encontrada"
+
+#: app/root.tsx
+msgid "Something went wrong"
+msgstr "Algo salió mal"

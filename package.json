@@ -1,0 +1,48 @@
+{
+	"name": "project",
+	"version": "0.0.0",
+	"private": true,
+	"workspaces": [
+		"apps/*",
+		"packages/*"
+	],
+	"scripts": {
+		"dev": "bun run --parallel --filter '@project/api' --filter '@project/web' dev",
+		"build": "bun run --filter '*' build",
+		"lint": "oxlint --type-aware",
+		"typecheck": "bun run --filter '*' typecheck",
+		"format": "bun fmt .",
+		"format:check": "bun fmt --check .",
+		"test": "bun test"
+	},
+	"devDependencies": {
+		"@types/bun": "catalog:",
+		"oxlint": "catalog:",
+		"oxlint-tsgolint": "catalog:",
+		"typescript": "catalog:"
+	},
+	"packageManager": "bun@1.4.4",
+	"catalog": {
+		"@cloudflare/vite-plugin": "1.72.1",
+		"@hono/zod-openapi": "1.6.4",
+		"@lingui/babel-plugin-lingui-macro": "6.12.0",
+		"@lingui/cli": "6.12.0",
+		"@lingui/core": "6.12.0",
+		"@lingui/format-po": "6.12.0",
+		"@lingui/react": "6.12.0",
+		"@modelcontextprotocol/server": "2.4.0",
+		"@types/bun": "1.4.5",
+		"@types/react": "19.3.0",
+		"@types/react-dom": "19.3.0",
+		"agents": "0.35.0",
+		"hono": "4.13.23",
+		"oxlint": "1.96.0",
+		"oxlint-tsgolint": "7.0.2009",
+		"react": "19.3.0",
+		"react-dom": "19.3.0",
+		"typescript": "7.0.2",
+		"vite": "8.4.1",
+		"wrangler": "4.171.0",
+		"zod": "4.6.7"
+	}
+}

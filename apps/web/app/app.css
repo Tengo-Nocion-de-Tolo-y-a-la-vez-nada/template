@@ -1,0 +1,10 @@
+@import 'tailwindcss' source('.');
+
+html,
+body {
+	@apply bg-white text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100;
+
+	@media (prefers-color-scheme: dark) {
+		color-scheme: dark;
+	}
+}

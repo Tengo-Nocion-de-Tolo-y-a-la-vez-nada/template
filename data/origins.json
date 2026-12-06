@@ -1,0 +1,37 @@
+[
+	{
+		"id": "co-huila",
+		"country": "CO",
+		"region": "Huila",
+		"altitude_m": { "min": 1200, "max": 2000 },
+		"varieties": ["Caturra", "Castillo", "Pink Bourbon"]
+	},
+	{
+		"id": "et-yirgacheffe",
+		"country": "ET",
+		"region": "Yirgacheffe",
+		"altitude_m": { "min": 1750, "max": 2200 },
+		"varieties": ["Ethiopian landraces"]
+	},
+	{
+		"id": "mx-chiapas",
+		"country": "MX",
+		"region": "Chiapas",
+		"altitude_m": { "min": 900, "max": 1800 },
+		"varieties": ["Bourbon", "Typica", "Marsellesa"]
+	},
+	{
+		"id": "mx-veracruz",
+		"country": "MX",
+		"region": "Veracruz",
+		"altitude_m": { "min": 800, "max": 1600 },
+		"varieties": ["Typica", "Garnica", "Bourbon"]
+	},
+	{
+		"id": "pa-boquete",
+		"country": "PA",
+		"region": "Boquete",
+		"altitude_m": { "min": 1300, "max": 2000 },
+		"varieties": ["Geisha", "Catuai"]
+	}
+]

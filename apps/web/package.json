@@ -1,0 +1,42 @@
+{
+	"name": "@project/web",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "react-router dev",
+		"build": "react-router build",
+		"deploy": "react-router build && wrangler deploy",
+		"typecheck": "wrangler types && react-router typegen && tsc -b",
+		"lingui:extract": "lingui extract --clean"
+	},
+	"dependencies": {
+		"@lingui/core": "catalog:",
+		"@lingui/react": "catalog:",
+		"@project/api": "workspace:*",
+		"@project/common": "workspace:*",
+		"hono": "catalog:",
+		"isbot": "5.2.5",
+		"react": "catalog:",
+		"react-dom": "catalog:",
+		"react-router": "8.5.3"
+	},
+	"devDependencies": {
+		"@babel/preset-typescript": "~7.29.7",
+		"@cloudflare/vite-plugin": "catalog:",
+		"@lingui/babel-plugin-lingui-macro": "catalog:",
+		"@lingui/cli": "catalog:",
+		"@lingui/format-po": "catalog:",
+		"@lingui/vite-plugin": "6.12.0",
+		"@react-router/dev": "8.5.3",
+		"@tailwindcss/vite": "4.3.5",
+		"@types/node": "26.6.11",
+		"@types/react": "catalog:",
+		"@types/react-dom": "catalog:",
+		"tailwindcss": "4.3.5",
+		"typescript": "catalog:",
+		"vite": "catalog:",
+		"vite-plugin-babel": "1.7.3",
+		"wrangler": "catalog:"
+	}
+}
