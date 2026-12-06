@@ -7,8 +7,9 @@
 		"dev": "react-router dev",
 		"build": "react-router build",
 		"deploy": "react-router build && wrangler deploy",
-		"typecheck": "wrangler types && react-router typegen && tsc -b",
-		"lingui:extract": "lingui extract --clean"
+		"typecheck": "bun run types && react-router typegen && tsc -b",
+		"lingui:extract": "lingui extract --clean",
+		"types": "wrangler types"
 	},
 	"dependencies": {
 		"@lingui/core": "catalog:",

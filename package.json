@@ -13,7 +13,8 @@
 		"typecheck": "bun run --filter '*' typecheck",
 		"format": "bun fmt .",
 		"format:check": "bun fmt --check .",
-		"test": "bun test"
+		"test": "bun test",
+		"postinstall": "bun run --filter '@project/api' --filter '@project/web' types"
 	},
 	"devDependencies": {
 		"@types/bun": "catalog:",

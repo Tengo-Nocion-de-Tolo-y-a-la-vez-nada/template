@@ -2,13 +2,13 @@
 
 The starting point for every project in [Tengo Noción de Tolo y a la vez nada](https://github.com/Tengo-Nocion-de-Tolo-y-a-la-vez-nada): a Bun monorepo with an API, an MCP server, a website and a mobile app, all reading one open dataset of coffee origins.
 
-| Workspace         | What                                                          | Local                          |
-| ----------------- | ------------------------------------------------------------- | ------------------------------ |
-| `apps/api`        | Hono on Cloudflare Workers: REST, OpenAPI, `llms.txt`, MCP    | http://localhost:8787          |
-| `apps/web`        | React Router on Cloudflare Workers, SSR, English and Spanish  | http://localhost:5173          |
-| `apps/app`        | Expo (iOS, Android, web)                                      | `bun run --filter @project/app ios` |
-| `packages/common` | zod schemas and data functions shared by everything           |                                |
-| `data/`           | Open data (CC BY 4.0)                                         |                                |
+| Workspace         | What                                                         | Local                               |
+| ----------------- | ------------------------------------------------------------ | ----------------------------------- |
+| `apps/api`        | Hono on Cloudflare Workers: REST, OpenAPI, `llms.txt`, MCP   | http://localhost:8787               |
+| `apps/web`        | React Router on Cloudflare Workers, SSR, English and Spanish | http://localhost:5173               |
+| `apps/app`        | Expo (iOS, Android, web)                                     | `bun run --filter @project/app ios` |
+| `packages/common` | zod schemas and data functions shared by everything          |                                     |
+| `data/`           | Open data (CC BY 4.0)                                        |                                     |
 
 ## Run it
 
