@@ -14,7 +14,7 @@
 		"@lingui/core": "catalog:",
 		"@lingui/react": "catalog:",
 		"@project/api": "workspace:*",
-		"@tanstack/react-query": "5.108.5",
+		"@tanstack/react-query": "5.108.7",
 		"expo": "~58.1.1",
 		"expo-constants": "~58.0.16",
 		"expo-font": "~58.0.12",
@@ -39,13 +39,13 @@
 		"react-native-worklets": "0.13.0"
 	},
 	"devDependencies": {
-		"@babel/core": "~7.29.7",
+		"@babel/core": "~8.1.8",
 		"@lingui/babel-plugin-lingui-macro": "catalog:",
 		"@lingui/cli": "catalog:",
 		"@lingui/format-po": "catalog:",
-		"@lingui/metro-transformer": "6.12.0",
+		"@lingui/metro-transformer": "6.13.0",
 		"@types/react": "catalog:",
-		"babel-preset-expo": "~58.0.0",
+		"babel-preset-expo": "~58.0.31",
 		"typescript": "catalog:"
 	}
 }
