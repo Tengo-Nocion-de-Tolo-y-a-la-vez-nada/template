@@ -9,7 +9,7 @@
 	"scripts": {
 		"dev": "bun run --parallel --filter '@project/api' --filter '@project/web' dev",
 		"build": "bun run --filter '*' build",
-		"lint": "oxlint --type-aware",
+		"lint": "bun lint --no-script --type-aware",
 		"typecheck": "bun run --filter '*' typecheck",
 		"format": "bun fmt .",
 		"format:check": "bun fmt --check .",
@@ -17,12 +17,9 @@
 		"postinstall": "bun run --filter '@project/api' --filter '@project/web' types"
 	},
 	"devDependencies": {
-		"@types/bun": "catalog:",
-		"oxlint": "catalog:",
-		"oxlint-tsgolint": "catalog:",
-		"typescript": "catalog:"
+		"@types/bun": "catalog:"
 	},
-	"packageManager": "bun@1.4.4",
+	"packageManager": "bun@1.5.0",
 	"catalog": {
 		"@cloudflare/vite-plugin": "1.72.1",
 		"@hono/zod-openapi": "1.6.4",
@@ -37,11 +34,9 @@
 		"@types/react-dom": "19.3.0",
 		"agents": "0.35.0",
 		"hono": "4.13.23",
-		"oxlint": "1.96.0",
-		"oxlint-tsgolint": "7.0.2009",
 		"react": "19.3.0",
 		"react-dom": "19.3.0",
-		"typescript": "7.0.2",
+		"typescript": "~6.0.3",
 		"vite": "8.4.1",
 		"wrangler": "4.171.0",
 		"zod": "4.6.7"

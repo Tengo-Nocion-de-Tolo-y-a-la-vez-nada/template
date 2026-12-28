@@ -7,7 +7,7 @@
 		"dev": "react-router dev",
 		"build": "react-router build",
 		"deploy": "react-router build && wrangler deploy",
-		"typecheck": "bun run types && react-router typegen && tsc -b",
+		"typecheck": "bun run types && react-router typegen && bun check",
 		"lingui:extract": "lingui extract --clean",
 		"types": "wrangler types"
 	},
@@ -35,7 +35,6 @@
 		"@types/react": "catalog:",
 		"@types/react-dom": "catalog:",
 		"tailwindcss": "4.3.5",
-		"typescript": "catalog:",
 		"vite": "catalog:",
 		"vite-plugin-babel": "1.7.3",
 		"wrangler": "catalog:"
